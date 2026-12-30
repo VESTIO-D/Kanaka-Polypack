@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biodegradable Products — Kanaka Polypack</title>
+<meta name="description" content="Explore Kanaka Polypack's biodegradable packaging range: compostable bottles, trays, jars and vials made from PLA, PBAT, PHA and starch blends for food, pharma and agri.">
+<meta name="theme-color" content="#0B281A">
+<meta property="og:title" content="Biodegradable Products — Kanaka Polypack">
+<meta property="og:description" content="Explore Kanaka Polypack's biodegradable packaging range: compostable bottles, trays, jars and vials made from PLA, PBAT, PHA and starch blends for food, pharma and agri.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D5C3B'/%3E%3Cpath d='M19 46C19 28 31 16 49 16c0 19-11 30-30 30Z' fill='%23C9E66B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   KANAKA POLYPACK — Concept Website
+   Nature-inspired design system · shared across all pages
+   ============================================================ */
+:root{
+  --paper:#FAF7EF; --cream:#F1ECDD; --sand:#E6DFC9; --card:#FFFDF6;
+  --ink:#0E2418; --body-c:#3C5646; --muted:#5E7768;
+  --pine:#0B281A; --deep:#103521; --forest:#1D5C3B; --moss:#3F7E55; --leaf:#6CB87F;
+  --lime:#C9E66B; --lime2:#A9D54B; --amber:#E2A63C;
+  --line:rgba(14,36,24,.13); --line2:rgba(247,244,234,.16);
+  --r-l:26px; --r-m:18px; --r-s:12px;
+  --sh-s:0 2px 12px rgba(14,36,24,.06);
+  --sh-m:0 22px 48px -20px rgba(14,36,24,.28);
+  --sh-l:0 36px 90px -28px rgba(11,40,26,.5);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  font-family:var(--f-body);background:var(--paper);color:var(--body-c);
+  font-size:1.03rem;line-height:1.68;overflow-x:hidden;
+  animation:pagein .8s var(--ease) both;
+}
+/* film grain overlay */
+body::after{
+  content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px;
+}
+::selection{background:var(--lime);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg .ic, .ic{width:1.15em;height:1.15em;flex:none}
+:focus-visible{outline:2px dashed var(--moss);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;z-index:3000;background:var(--pine);color:var(--paper);padding:.7em 1.2em;border-radius:10px}
+.skip:focus{left:12px}
+::-webkit-scrollbar{width:11px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--moss);border-radius:8px;border:3px solid var(--cream)}
+
+/* ---------- layout ---------- */
+.container{width:min(1180px,92vw);margin-inline:auto}
+.sec{padding-block:clamp(64px,9vw,112px);position:relative}
+.sec-cream{background:var(--cream)}
+.sec-dark{background:var(--pine);color:#E6EDDE}
+.sec-dark .eyebrow{color:var(--lime)}
+.sec-head{max-width:760px;margin-bottom:clamp(30px,5vw,54px)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .lead{margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--f-display);color:var(--ink);font-weight:550;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+.sec-dark h1,.sec-dark h2,.sec-dark h3,.sec-dark h4{color:#F3F6E9}
+.it{font-style:italic;font-weight:480;color:var(--forest)}
+.sec-dark .it,.cta-band .it{color:var(--lime);font-weight:550}
+h2{font-size:clamp(1.9rem,3.6vw,2.75rem)}
+h3{font-size:1.28rem;line-height:1.25}
+.lead{font-size:clamp(1.02rem,1.5vw,1.18rem);color:var(--muted);max-width:62ch;margin-top:14px}
+.sec-dark .lead{color:rgba(230,237,222,.75)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55em;font-size:.76rem;font-weight:700;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--moss);
+}
+.eyebrow::before{content:"";width:9px;height:9px;background:var(--lime2);border-radius:60% 40% 55% 45%;transform:rotate(45deg)}
+.mt-s{margin-top:18px}.mt-m{margin-top:28px}.mt-l{margin-top:44px}
+.grid{display:grid;gap:20px}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(34px,5vw,72px);align-items:center}
+.ticks{margin-top:18px;display:grid;gap:6px}
+.ticks li{display:flex;gap:.75em;align-items:flex-start;color:var(--body-c)}
+.ticks .ic{color:var(--moss);margin-top:.28em}
+.sec-dark .ticks li{color:rgba(230,237,222,.82)}
+.sec-dark .ticks .ic{color:var(--lime)}
+.note{font-size:.82rem;color:var(--muted);font-style:italic;margin-top:14px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.55em;border-radius:999px;
+  font-family:var(--f-body);font-weight:600;font-size:.98rem;line-height:1;white-space:nowrap;
+  transition:transform .35s var(--ease),box-shadow .35s,background .3s,color .3s,border-color .3s;
+  position:relative;cursor:pointer;
+}
+.btn .ic{transition:transform .35s var(--ease)}
+.btn:hover .ic{transform:translateX(4px)}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--forest);color:#F6FAEE;box-shadow:0 14px 30px -12px rgba(29,92,59,.55)}
+.btn-primary:hover{background:var(--moss);transform:translateY(-3px);box-shadow:0 20px 36px -12px rgba(29,92,59,.6)}
+.btn-light{background:var(--lime);color:var(--ink);box-shadow:0 14px 30px -12px rgba(169,213,75,.55)}
+.btn-light:hover{background:#B8E45C;transform:translateY(-3px)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--forest);color:var(--forest);transform:translateY(-3px)}
+.btn-white{background:var(--paper);color:var(--pine)}
+.btn-white:hover{background:#fff;transform:translateY(-3px)}
+.btn-sm{padding:.68em 1.15em;font-size:.88rem}
+.link-more{display:inline-flex;align-items:center;gap:.55em;font-weight:600;color:var(--forest);font-size:.95rem}
+.link-more .ic{transition:transform .35s var(--ease)}
+.link-more:hover .ic{transform:translateX(5px)}
+.sec-dark .link-more{color:var(--lime)}
+
+/* ---------- progress + nav ---------- */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:120;background:linear-gradient(90deg,var(--lime2),var(--moss));transform:scaleX(0);transform-origin:left}
+.nav{position:fixed;inset-inline:0;top:0;z-index:50;padding-block:16px;transition:transform .45s var(--ease),background .35s,box-shadow .35s,padding .35s}
+.nav.scrolled{background:rgba(250,247,239,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(14,36,24,.18);padding-block:9px}
+.nav.nav-hide{transform:translateY(-110%)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-t{font-family:var(--f-display);font-size:1.22rem;line-height:1;color:var(--ink);letter-spacing:-.01em}
+.brand-t strong{font-weight:650}
+.brand-t em{font-weight:450}
+.brand-t small{display:block;font-family:var(--f-body);font-size:.56rem;font-weight:700;letter-spacing:.34em;color:var(--moss);margin-top:.62em}
+.nav-links{display:flex;gap:2px}
+.nav-links a{padding:.62em .88em;border-radius:999px;font-size:.92rem;font-weight:500;color:var(--body-c);transition:background .25s,color .25s;position:relative}
+.nav-links a:hover{background:rgba(64,126,85,.1);color:var(--ink)}
+body[data-page="home"] a[data-nav="home"],
+body[data-page="rd"] a[data-nav="rd"],
+body[data-page="circular"] a[data-nav="circular"],
+body[data-page="bio"] a[data-nav="bio"],
+body[data-page="people"] a[data-nav="people"],
+body[data-page="foundation"] a[data-nav="foundation"],
+body[data-page="quality"] a[data-nav="quality"]{background:var(--pine);color:var(--paper)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.burger{display:none;position:relative;z-index:80;width:46px;height:46px;border-radius:50%;background:var(--card);border:1px solid var(--line);flex-direction:column;align-items:center;justify-content:center;gap:6px;transition:background .3s,border-color .3s}
+.burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .4s var(--ease),background .3s}
+.burger.open{background:var(--forest);border-color:var(--forest)}
+.burger.open span{background:var(--paper)}
+.burger.open span:first-child{transform:translateY(4px) rotate(45deg)}
+.burger.open span:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+/* drawer (mobile menu) */
+.drawer{
+  position:fixed;inset:0;z-index:60;background:var(--pine);color:var(--paper);
+  display:flex;flex-direction:column;justify-content:center;padding:90px 8vw 40px;
+  clip-path:circle(0 at calc(100% - 47px) 47px);visibility:hidden;
+  transition:clip-path .65s var(--ease),visibility 0s .65s;
+}
+.drawer.open{clip-path:circle(150% at calc(100% - 47px) 47px);visibility:visible;transition:clip-path .65s var(--ease)}
+.drawer::before{content:"";position:absolute;width:60vmax;height:60vmax;border-radius:50%;background:radial-gradient(circle,rgba(105,184,127,.22),transparent 65%);top:-20vmax;right:-18vmax;pointer-events:none}
+.drawer nav{display:grid;gap:6px;position:relative}
+.drawer nav a{
+  font-family:var(--f-display);font-size:clamp(1.7rem,6.5vw,2.4rem);color:#EDF3E1;font-weight:500;
+  display:flex;align-items:baseline;gap:.7rem;opacity:0;transform:translateY(26px);
+  transition:opacity .5s var(--ease),transform .5s var(--ease),color .25s;
+}
+.drawer nav a i{font-style:normal;font-family:var(--f-body);font-size:.8rem;color:var(--lime2);font-weight:600}
+.drawer nav a:hover{color:var(--lime)}
+.drawer.open nav a{opacity:1;transform:none;transition-delay:calc(var(--i)*.055s + .18s)}
+.drawer-foot{margin-top:auto;padding-top:34px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:rgba(237,243,225,.66);font-size:.9rem;position:relative}
+.drawer-foot .btn{margin-top:0}
+.drawer-cta{margin-top:30px;position:relative}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:96svh;display:flex;align-items:center;padding:150px 0 70px;overflow:visible}
+.hero.near{min-height:78svh}
+.hero .container{position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(2.65rem,5.7vw,4.5rem);margin-top:22px}
+.hero .lead{font-size:clamp(1.06rem,1.7vw,1.28rem)}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px}
+.trust span{display:inline-flex;gap:.5em;align-items:center;font-size:.88rem;color:var(--muted);font-weight:500}
+.trust .ic{color:var(--moss)}
+[data-hi]{animation:riseIn 1s var(--ease) both;animation-delay:calc(var(--hi)*.13s + .15s)}
+
+/* hero art stage */
+.art-stage{position:relative;display:grid;place-items:center;min-height:440px}
+.art-stage>*{grid-area:1/1}
+.art-blob{
+  position:absolute;inset:0;margin:auto;width:86%;aspect-ratio:1;background:linear-gradient(140deg,#DFEAC6 0%,#A5CDAA 55%,#5E9E77 100%);
+  border-radius:44% 56% 58% 42%/48% 42% 58% 52%;opacity:.55;filter:blur(2px);
+  animation:morph 16s ease-in-out infinite alternate;
+}
+.art-ring{width:104%;aspect-ratio:1;max-width:none;animation:spin 70s linear infinite;opacity:.5}
+.art-main{position:relative;z-index:2;width:min(400px,82%);filter:drop-shadow(0 34px 44px rgba(16,53,33,.28))}
+.fchip{
+  position:absolute;z-index:3;display:flex;gap:.6em;align-items:center;padding:.62em .95em;
+  background:rgba(255,253,246,.9);backdrop-filter:blur(8px);border:1px solid var(--line);
+  border-radius:999px;font-size:.83rem;font-weight:600;color:var(--ink);box-shadow:var(--sh-s);
+  animation:floaty 7s ease-in-out infinite;
+}
+.fchip b{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--lime),var(--lime2));color:var(--pine)}
+.fc-1{top:9%;left:-3%;animation-delay:.2s}
+.fc-2{top:26%;right:-7%;animation-delay:1.3s}
+.fc-3{bottom:13%;left:2%;animation-delay:2.4s}
+
+/* ---------- marquee ---------- */
+.marquee{width:112vw;margin-inline:-6vw;transform:rotate(-1.3deg);background:var(--pine);color:#EDF3E1;overflow:hidden;padding:15px 0;box-shadow:var(--sh-m);position:relative;z-index:3;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq-set{display:flex;align-items:center;flex:none}
+.mq-set span{display:inline-flex;align-items:center;gap:.9rem;padding:0 1.6rem;font-weight:600;font-size:.95rem;letter-spacing:.03em;white-space:nowrap}
+.mq-set .ic{color:var(--lime)}
+.marquee:hover .mq-track{animation-play-state:paused}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.stat{padding:clamp(22px,3vw,36px) 18px;text-align:center;position:relative}
+.stat+.stat::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:1px;background:var(--line)}
+.stat b{display:block;font:600 clamp(2rem,3.6vw,3rem)/1 var(--f-display);color:var(--ink)}
+.stat span{display:block;margin-top:10px;font-size:.86rem;color:var(--muted);font-weight:500}
+.stats.on-dark{border-color:var(--line2)}
+.stats.on-dark .stat+.stat::before{background:var(--line2)}
+.stats.on-dark .stat b{color:var(--lime)}
+
+/* ---------- cards ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:28px;
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .4s;position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-7px);box-shadow:var(--sh-m);border-color:rgba(64,126,85,.32)}
+.card h3{margin-top:16px}
+.card p{margin-top:8px;font-size:.95rem;color:var(--muted)}
+.icon-chip{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,var(--lime),var(--lime2));color:var(--pine);box-shadow:0 10px 22px -8px rgba(169,213,75,.6)}
+.icon-chip .ic{width:24px;height:24px}
+.icon-chip.c-forest{background:linear-gradient(135deg,var(--forest),var(--moss));color:var(--lime);box-shadow:0 10px 22px -8px rgba(29,92,59,.5)}
+.icon-chip.c-amber{background:linear-gradient(135deg,#F2C36B,var(--amber));color:#5A3C0B;box-shadow:0 10px 22px -8px rgba(226,166,60,.5)}
+.icon-chip.c-cream{background:var(--cream);color:var(--forest);border:1px solid var(--line);box-shadow:none}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.card:has(> .tags){display:flex;flex-direction:column}
+.card:has(> .tags) .tags{margin-top:auto;padding-top:14px}
+.tag{font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--moss);border:1px solid rgba(63,126,85,.35);border-radius:999px;padding:.38em .75em;background:rgba(169,213,75,.09)}
+
+/* link tiles (site map) */
+.tile{display:flex;flex-direction:column;align-items:flex-start;padding:26px 26px 22px}
+.tile .go{
+  margin-top:auto;padding-top:18px;display:inline-flex;align-items:center;gap:.55em;font-weight:600;color:var(--forest);font-size:.94rem;
+}
+.tile .go .ic{transition:transform .35s var(--ease)}
+.tile:hover .go .ic{transform:translateX(6px)}
+.tile .num{position:absolute;top:20px;right:22px;font:600 .95rem var(--f-display);color:rgba(14,36,24,.36)}
+
+/* product cards */
+.pcard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.pcard .art{
+  height:230px;display:grid;place-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(120% 100% at 30% 15%,#FFFEFA 0%,var(--cream) 70%,#E9E3CC 100%);
+}
+.pcard .art svg{width:auto;height:74%;transition:transform .6s var(--ease)}
+.pcard:hover .art svg{transform:translateY(-8px) scale(1.05) rotate(-1.5deg)}
+.pcard .art::after{
+  content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.5) 50%,transparent 60%);
+  transform:translateX(-120%);transition:transform .9s var(--ease);
+}
+.pcard:hover .art::after{transform:translateX(120%)}
+.pcard .bd{padding:20px 22px 24px;display:flex;flex-direction:column}
+.pcard .bd h3{font-size:1.12rem}
+.pcard .bd p{margin-top:6px}
+.pcard .spec-row{margin-top:auto}
+.pcard .spec-row+.tags{margin-top:10px}
+.spec-row{display:flex;gap:8px;flex-wrap:wrap}
+.spec{font-size:.72rem;font-weight:600;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:.35em .65em;color:var(--body-c)}
+.pcard .hide-el{display:none}
+
+/* filter pills */
+.fbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.fbtn{padding:.62em 1.25em;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:.9rem;color:var(--body-c);transition:all .3s;background:var(--card)}
+.fbtn:hover{border-color:var(--moss);color:var(--forest)}
+.fbtn.on{background:var(--pine);color:var(--paper);border-color:var(--pine)}
+[data-cat]{transition:opacity .4s}
+[data-cat].pop{animation:fadeUp .55s var(--ease) both}
+[data-cat].hide{display:none}
+
+/* ---------- steps / process ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px;position:relative}
+.step{position:relative;padding:26px 20px 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-m);transition:transform .45s var(--ease),box-shadow .45s}
+.step:hover{transform:translateY(-6px);box-shadow:var(--sh-m)}
+.step .num{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font:600 1.05rem var(--f-display);background:var(--pine);color:var(--lime);margin-bottom:16px}
+.step h3{font-size:1.08rem}
+.step p{margin-top:6px;font-size:.9rem;color:var(--muted)}
+.step::after{
+  content:"";position:absolute;top:50%;right:-16px;width:10px;height:10px;border-top:2px solid var(--moss);
+  border-right:2px solid var(--moss);transform:translateY(-50%) rotate(45deg);opacity:.5;
+}
+.step:last-child::after{display:none}
+.steps.narrow{--n:5}
+.steps.v{grid-template-columns:1fr;gap:14px;max-width:760px}
+.steps.v .step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:22px 24px}
+.steps.v .step .num{margin-bottom:0}
+.steps.v .step::after{top:auto;bottom:12px;right:22px;transform:rotate(135deg)}
+.steps.v .step:last-child::after{display:none}
+
+/* ---------- accordion ---------- */
+.acc{border:1px solid var(--line);border-radius:var(--r-m);background:var(--card);overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.acc:hover{border-color:rgba(64,126,85,.4)}
+.acc+.acc{margin-top:12px}
+.acc-head{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:19px 22px;font-weight:600;font-size:1.02rem;color:var(--ink)}
+.acc-head .ic-mark{color:var(--moss)}
+.acc-ic{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:transform .45s var(--ease),background .3s,border-color .3s}
+.acc-ic .ic{width:14px;height:14px;color:var(--forest)}
+.acc.open{box-shadow:var(--sh-m);border-color:rgba(64,126,85,.4)}
+.acc.open .acc-ic{transform:rotate(45deg);background:var(--forest);border-color:var(--forest)}
+.acc.open .acc-ic .ic{color:var(--paper)}
+.acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+.acc.open .acc-body{grid-template-rows:1fr}
+.acc-body>div{overflow:hidden}
+.acc-body p{padding:0 22px 22px;font-size:.96rem;color:var(--muted)}
+.acc-body .ticks{padding:0 22px 22px}
+
+/* ---------- tabs ---------- */
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:30px}
+.tab{padding:.68em 1.3em;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:.9rem;color:var(--body-c);background:var(--card);transition:all .3s}
+.tab:hover{border-color:var(--moss);color:var(--forest)}
+.tab.on{background:var(--forest);color:#F2F7EA;border-color:var(--forest)}
+[data-pane]{display:none}
+[data-pane].on{display:block;animation:fadeUp .55s var(--ease) both}
+
+/* ---------- dark band + blobs ---------- */
+.glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+.glow.lime{background:rgba(169,213,75,.28)}
+.glow.teal{background:rgba(108,184,127,.2)}
+
+/* ---------- spec table ---------- */
+.table-wrap{border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;background:var(--card)}
+table.spec{width:100%;border-collapse:collapse;font-size:.93rem}
+table.spec th{background:var(--pine);color:#EDF3E1;text-align:left;padding:15px 18px;font-weight:600;font-size:.85rem;letter-spacing:.04em}
+table.spec td{padding:13px 18px;border-top:1px solid var(--line);color:var(--body-c)}
+table.spec td:first-child{font-weight:600;color:var(--ink)}
+table.spec tr td:nth-child(2){color:var(--muted)}
+.table-scroll{overflow-x:auto}
+
+/* material bars */
+.mat{margin-top:16px}
+.mat .lbl{display:flex;justify-content:space-between;font-size:.85rem;font-weight:600;color:var(--ink);margin-bottom:7px}
+.mat .lbl em{color:var(--muted);font-style:normal;font-weight:500}
+.bar{height:10px;border-radius:99px;background:var(--sand);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--lime2),var(--forest));transform-origin:left;transform:scaleX(var(--w));transition:transform 1.4s var(--ease) .2s}
+.rv:not(.in) .bar i{transform:scaleX(0)}
+
+/* ---------- loop diagram ---------- */
+.loop-wrap{position:relative;max-width:520px;margin-inline:auto;width:100%}
+.loop-wrap .loop-svg{width:100%;height:auto}
+.loop-rot{transform-box:fill-box;transform-origin:center;animation:spin 55s linear infinite}
+.ln{transform-box:fill-box;transform-origin:center;animation:nodepulse 4.8s ease-in-out infinite;animation-delay:calc(var(--i)*.8s)}
+.loop-svg .lt{font-family:var(--f-body);font-size:13.5px;font-weight:600;fill:var(--muted);text-anchor:middle}
+.loop-svg .lt-big{font-family:var(--f-display);font-size:30px;font-weight:550;fill:var(--ink);text-anchor:middle}
+.loop-svg .lt-sub{font-family:var(--f-body);font-size:12.5px;fill:var(--muted);text-anchor:middle}
+.loop-svg .ln-lbl{font-family:var(--f-body);font-size:11.5px;font-weight:600;letter-spacing:.02em;text-anchor:middle}
+
+/* comparison (linear vs circular) */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cmp .side{border-radius:var(--r-l);padding:clamp(24px,3.4vw,40px);border:1px solid var(--line);background:var(--card)}
+.cmp .side.hot{background:var(--pine);color:#E6EDDE;border-color:transparent;position:relative;overflow:hidden}
+.cmp h3{display:flex;align-items:center;gap:.6em;font-size:1.2rem}
+.cmp .side.hot h3{color:#F3F6E9}
+.cmp .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.cmp .node{padding:.6em 1em;border-radius:12px;font-weight:600;font-size:.92rem;display:inline-flex;align-items:center;gap:.5em}
+.cmp .dead{background:rgba(14,36,24,.06);color:#5B6B60;border:1px dashed rgba(14,36,24,.25)}
+.cmp .live{background:rgba(169,213,75,.16);color:var(--lime);border:1px dashed rgba(169,213,75,.5)}
+.cmp .arrow{color:var(--muted);opacity:.6}
+.cmp p{margin-top:18px;font-size:.94rem;color:var(--muted)}
+.cmp .side.hot p{color:rgba(230,237,222,.72)}
+
+/* ---------- quote ---------- */
+.quote{max-width:820px;margin-inline:auto;text-align:center;position:relative;padding:clamp(30px,5vw,54px)}
+.quote .qmark{font:600 clamp(4rem,8vw,6rem)/0.6 var(--f-display);color:var(--lime2);opacity:.5;display:block}
+.quote p{font-family:var(--f-display);font-size:clamp(1.3rem,2.6vw,1.85rem);font-style:italic;color:var(--ink);line-height:1.4;margin-top:14px}
+.quote cite{display:block;margin-top:22px;font-style:normal;font-size:.92rem;color:var(--muted);font-weight:600}
+.quote cite span{display:block;font-weight:400;color:var(--muted)}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--deep) 0%,var(--forest) 100%);border-radius:var(--r-l);
+  padding:clamp(36px,6vw,68px);position:relative;overflow:hidden;color:var(--paper);
+}
+.cta-band h2{color:#F3F6E9;font-size:clamp(1.8rem,3.6vw,2.7rem);max-width:22ch}
+.cta-band p{margin-top:14px;max-width:52ch;color:rgba(230,237,222,.78)}
+.cta-band .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.cta-band::before{content:"";position:absolute;width:46vmin;height:46vmin;border-radius:47% 53% 56% 44%/50% 46% 54% 50%;background:rgba(169,213,75,.14);top:-16vmin;right:-8vmin;animation:morph 14s ease-in-out infinite alternate}
+.cta-band::after{content:"";position:absolute;width:34vmin;height:34vmin;border-radius:56% 44% 47% 53%/44% 56% 44% 56%;background:rgba(108,184,127,.16);bottom:-14vmin;left:-6vmin;animation:morph 11s 1.2s ease-in-out infinite alternate-reverse}
+.cta-band>*{position:relative;z-index:1}
+
+/* ---------- footer ---------- */
+.footer{background:var(--pine);color:rgba(237,243,225,.72);position:relative;overflow:hidden;padding:clamp(54px,7vw,84px) 0 0}
+.footer::before{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,rgba(105,184,127,.12),transparent 62%);top:-38vmax;left:-16vmax;pointer-events:none}
+.f-grid{display:grid;grid-template-columns:2.1fr 1fr 1fr 1.35fr;gap:clamp(28px,4vw,48px);position:relative}
+.f-grid h4{font-family:var(--f-body);font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.f-grid li{margin-bottom:11px}
+.f-grid a{transition:color .25s,padding .25s;display:inline-flex;align-items:center;gap:.5em;font-size:.95rem}
+.f-grid a:hover{color:var(--lime);padding-left:4px}
+.f-about p{font-size:.95rem;margin:18px 0 22px;max-width:34ch;color:rgba(237,243,225,.62)}
+.f-contact li{display:flex;gap:.8em;align-items:flex-start;margin-bottom:12px;font-size:.92rem}
+.f-contact .ic{color:var(--lime2);margin-top:.25em}
+.f-socials{display:flex;gap:10px;margin-top:6px}
+.f-socials a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:#DDE8D2;transition:all .3s}
+.f-socials a:hover{background:var(--lime);border-color:var(--lime);color:var(--ink);transform:translateY(-3px)}
+.f-bottom{border-top:1px solid var(--line2);margin-top:clamp(40px,5vw,60px);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:rgba(237,243,225,.5);position:relative}
+
+/* back to top + toast */
+.btt{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--paper);box-shadow:var(--sh-m);z-index:70;opacity:0;translate:0 14px;pointer-events:none;transition:opacity .35s,translate .35s,background .3s}
+.btt.show{opacity:1;translate:0 0;pointer-events:auto}
+.btt:hover{background:var(--moss)}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,16px);opacity:0;background:var(--pine);color:#EDF3E1;padding:.85em 1.4em;border-radius:999px;display:flex;gap:.7em;align-items:center;z-index:2100;transition:opacity .4s,transform .4s var(--ease);pointer-events:none;box-shadow:var(--sh-m);font-size:.92rem;max-width:88vw}
+.toast .ic{color:var(--lime2)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* chips cloud */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:.55em;padding:.6em 1.05em;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.88rem;font-weight:500;color:var(--body-c);transition:all .3s}
+.chip:hover{border-color:var(--moss);transform:translateY(-2px)}
+.chip .ic{color:var(--moss)}
+.sec-dark .chip{background:rgba(255,253,246,.05);border-color:var(--line2);color:#DCE7D3}
+.sec-dark .chip .ic{color:var(--lime2)}
+
+/* reveal system */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .85s var(--ease),transform .85s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rv-l{transform:translateX(-36px)}
+.rv-r{transform:translateX(36px)}
+.rv-s{transform:scale(.92)}
+
+/* keyframes */
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+@keyframes riseIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinR{to{transform:rotate(-360deg)}}
+@keyframes morph{0%{border-radius:44% 56% 58% 42%/48% 42% 58% 52%}50%{border-radius:58% 42% 44% 56%/44% 58% 42% 56%}100%{border-radius:42% 58% 52% 48%/56% 44% 56% 44%}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes nodepulse{0%,16%,100%{transform:scale(1)}8%{transform:scale(1.09)}}
+@keyframes dashmarch{to{stroke-dashoffset:-140}}
+@keyframes growbar{from{transform:scaleX(0)}}
+
+/* responsive */
+@media (max-width:1080px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .hero-grid{grid-template-columns:1fr}
+  .hero{min-height:auto;padding-top:130px}
+  .art-stage{min-height:380px;max-width:520px;margin-inline:auto;width:100%}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .cmp{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:880px){
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:40px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat+.stat::before{display:none}
+  .stat{border-top:1px solid var(--line)}
+  .stats .stat:nth-child(-n+2){border-top:0}
+  .steps .step::after{display:none}
+}
+@media (max-width:640px){
+  .g-2,.g-3,.g-4{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(2.3rem,10vw,3rem)}
+  .f-grid{grid-template-columns:1fr}
+  .fc-1{left:0}.fc-2{right:0}
+  .nav-cta .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+}
+
+</style>
+</head>
+<body data-page="bio">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 19.5C5.5 11 11 5 19.5 5c0 8.5-5.5 14.5-14 14.5Z"/><path d="M5.5 19.5C8 13.5 12 9.5 17 7.5"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5.5L4.8 18a2 2 0 0 0 1.8 3h10.8a2 2 0 0 0 1.8-3L14 8.5V3"/><path d="M7.2 14.5h9.6"/></symbol>
+    <symbol id="i-tube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v9a4 4 0 0 0 8 0V3"/><path d="M6.5 3h11"/></symbol>
+    <symbol id="i-recycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10a8 8 0 0 1 13.7-3.2L20.5 9"/><path d="M20.5 3.5V9h-5.5"/><path d="M19.5 14a8 8 0 0 1-13.7 3.2L3.5 15"/><path d="M3.5 20.5V15H9"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11Z"/></symbol>
+    <symbol id="i-feather" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5c-7 0-13 6-14 13l-2.5 4"/><path d="M6 17h9.5"/><path d="M12.5 10.5 6 17"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 11.5V6a1.5 1.5 0 0 1 3 0v5"/><path d="M10.5 11V5a1.5 1.5 0 0 1 3 0v6"/><path d="M13.5 11V6.5a1.5 1.5 0 0 1 3 0V13"/><path d="M16.5 12.5v3.5a5 5 0 0 1-5 5h-1.6l-3.1-4.5a1.6 1.6 0 0 1 2.5-2l1.2 1.4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l7.5 3v6c0 5-3.2 8.2-7.5 9.7C7.7 20 4.5 16.8 4.5 11.8v-6l7.5-3Z"/><path d="M8.8 12l2.3 2.3 4.4-4.6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.7 13.6 7 21l5-2.8L17 21l-1.7-7.4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v13H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v4h4"/><path d="M9.5 13h5M9.5 16.5h5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4.2L20 8v8l-8 4.2L4 16V8Z"/><path d="M4 8l8 4 8-4M12 12v8.2"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21h17"/><path d="M6 21v-8.5l4 2.8V12l4 2.8V12l4.5 2.3V21"/><path d="M6.5 9V4h2.5v5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 10h4l3 3v2.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.3"/><path d="M3.5 20c.6-3.6 2.9-5.7 5.5-5.7s4.9 2.1 5.5 5.7"/><circle cx="17.2" cy="9.2" r="2.6"/><path d="M16.4 14.6c2.4.3 3.9 2.2 4.1 5.4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S4 15.5 2.8 10.5a5 5 0 0 1 9.2-3.4A5 5 0 0 1 21.2 10.5C20 15.5 12 20.5 12 20.5Z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3H19v15.2a2 2 0 0 1-2 2H6.5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M4.5 16.5H19"/><path d="M8.5 7.5h6"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5.5"/><path d="M12 14v7.5M8.5 21.5h7"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9.5" width="16" height="11" rx="1.8"/><path d="M4 13.5h16M12 9.5v11"/><path d="M12 9.5c-3.8 0-5-1.8-4.6-3.4C7.8 4.4 10.8 4.6 12 9.5c1.2-4.9 4.2-5.1 4.6-3.4.4 1.6-.8 3.4-4.6 3.4Z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7.5" width="16" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M4 12.5h16"/></symbol>
+    <symbol id="i-med" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="4"/><path d="M12 8.5v8M8 12.5h8"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.4 3.2 14.6 0 18M12 3c-3.2 3.4-3.2 14.6 0 18"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5l1.6 4.4 4.4 1.6-4.4 1.6L11 15.5l-1.6-4.4L5 9.5l4.4-1.6L11 3.5Z"/><path d="M18.5 14.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9.9-2.3Z"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.4"/><path d="M12 2.5v3.1M12 18.4v3.1M2.5 12h3.1M18.4 12h3.1M5.4 5.4l2.2 2.2M16.4 16.4l2.2 2.2M18.6 5.4l-2.2 2.2M7.6 16.4l-2.2 2.2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-7-5.6-7-11.3a7 7 0 0 1 14 0c0 5.7-7 11.3-7 11.3Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.4 1.6a12.5 12.5 0 0 0 4.8 4.8L15 15l5 2v4a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13.5h9l1-13.5M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-weight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 9h11l1.5 11.5h-14L6.5 9Z"/><path d="M9 9a3 3 0 1 1 6 0"/></symbol>
+    <symbol id="i-gravity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10.5M8 10l4 4.5 4-4.5"/><path d="M5 18.5c1.7 2.2 4.2 3 7 3s5.3-.8 7-3"/></symbol>
+    <symbol id="i-helmet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0v2.5H4Z"/><path d="M12 7v-2"/><path d="M2.5 17.5h19"/><path d="M9 11.5v3.5M15 11.5v3.5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="brand" href="index.html" aria-label="Kanaka Polypack — Home">
+      <svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true">
+        <defs><linearGradient id="lgo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E7449"/><stop offset="1" stop-color="#12351F"/></linearGradient></defs>
+        <rect width="44" height="44" rx="13" fill="url(#lgo)"/>
+        <path d="M13 32C13 20.5 21.5 12 34 12c0 12.5-8.5 21-21 21Z" fill="#C9E66B"/>
+        <path d="M13 32c6-9.5 12-15.5 20-19.5" stroke="#10331F" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span class="brand-t"><strong>Kanaka</strong> <em>Polypack</em><small>PVT · LTD · INDIA</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a data-nav="home" href="index.html">Home</a>
+      <a data-nav="rd" href="rd.html">R&amp;D Hub</a>
+      <a data-nav="circular" href="circular.html">Circular</a>
+      <a data-nav="bio" href="biodegradable.html">Biodegradable</a>
+      <a data-nav="people" href="people.html">People</a>
+      <a data-nav="foundation" href="foundation.html">Foundation</a>
+      <a data-nav="quality" href="quality.html">Quality</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="mailto:info@kanakapolypack.in">Partner with us <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="index.html" style="--i:0"><i>01</i> Home</a>
+    <a href="rd.html" style="--i:1"><i>02</i> R&amp;D Design Hub</a>
+    <a href="circular.html" style="--i:2"><i>03</i> Circular Packaging</a>
+    <a href="biodegradable.html" style="--i:3"><i>04</i> Biodegradable Products</a>
+    <a href="people.html" style="--i:4"><i>05</i> People &amp; Culture</a>
+    <a href="foundation.html" style="--i:5"><i>06</i> Kanaka Foundation</a>
+    <a href="quality.html" style="--i:6"><i>07</i> Certifications &amp; Quality</a>
+  </nav>
+  <div class="drawer-cta"><a class="btn btn-light" href="mailto:info@kanakapolypack.in">Partner with us <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  <div class="drawer-foot">
+    <span>info@kanakapolypack.in</span>
+    <span>Concept design · figures illustrative</span>
+  </div>
+</div>
+
+<main id="main">
+<style>
+.pcat-note{font-size:.85rem;color:var(--muted);margin-top:10px}
+.bio-hero-art .art-main{width:min(340px,80%)}
+</style>
+
+<!-- ================= HERO ================= -->
+<section class="hero near">
+  <div class="glow lime" style="width:42vmin;height:42vmin;bottom:-6vmin;right:-8vmin"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow" data-hi style="--hi:0">Biodegradable Range</span>
+        <h1 data-hi style="--hi:1">Packaging that <span class="it">returns</span> to the earth.</h1>
+        <p class="lead" data-hi style="--hi:2">Our biodegradable line brings the same moulding craft to compostable materials — plant-based packs that perform on the shelf and disappear responsibly after.</p>
+        <div class="hero-actions" data-hi style="--hi:3">
+          <a class="btn btn-primary" href="#catalogue">Browse the range <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#materials">How they're made</a>
+        </div>
+        <div class="trust" data-hi style="--hi:4">
+          <span><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Plant-based materials</span>
+          <span><svg class="ic" aria-hidden="true"><use href="#i-recycle"/></svg> Compostable end-of-life</span>
+        </div>
+      </div>
+      <div class="art-stage bio-hero-art" data-hi style="--hi:2">
+        <div class="art-blob" style="background:linear-gradient(140deg,#EAF0CE 0%,#A5CD8F 55%,#5E9E77 100%)"></div>
+        <svg class="art-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" fill="none" stroke="#3F7E55" stroke-width=".6" stroke-dasharray="1.4 3.2" stroke-linecap="round"/></svg>
+        <svg class="art-main" viewBox="0 0 320 340" role="img" aria-label="Illustration of a sprout growing from soil inside a circular cycle">
+          <g class="loop-rot"><circle cx="160" cy="165" r="122" fill="none" stroke="#3F7E55" stroke-width="2.2" stroke-dasharray="5 14" stroke-linecap="round" opacity=".55"/></g>
+          <ellipse cx="160" cy="268" rx="88" ry="20" fill="#10331F" opacity=".14"/>
+          <path d="M118 262 q42 20 84 0 v-16 q-42 14 -84 0 Z" fill="#7A5B33"/>
+          <path d="M126 250 q34 12 68 0 l-8 -12 q-26 8 -52 0 Z" fill="#8E6A3C"/>
+          <circle cx="132" cy="256" r="4" fill="#5E4525"/><circle cx="168" cy="262" r="5" fill="#5E4525"/><circle cx="198" cy="254" r="3.5" fill="#5E4525"/>
+          <path d="M160 248 V150" stroke="#2E6A45" stroke-width="7" stroke-linecap="round"/>
+          <path d="M160 168 C118 164 100 132 104 106 c34 2 56 28 56 62Z" fill="#6CB87F"/>
+          <path d="M160 186 C202 182 220 150 216 124 c-34 2 -56 28 -56 62Z" fill="#A9D54B"/>
+          <path d="M160 128 C160 100 138 84 112 84 c2 -26 24 -38 48 -38 s48 12 48 38 c-24 0 -48 16 -48 44Z" fill="#3F7E55" opacity=".9"/>
+          <circle cx="160" cy="60" r="12" fill="#E2A63C"/>
+        </svg>
+        <div class="fchip fc-1"><b><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></b> Plant-based resins</div>
+        <div class="fchip fc-2"><b><svg class="ic" aria-hidden="true"><use href="#i-recycle"/></svg></b> Industrial compost</div>
+        <div class="fchip fc-3"><b><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></b> Certified streams</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATALOGUE ================= -->
+<section class="sec sec-cream" id="catalogue">
+  <div class="container">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Product catalogue</span>
+      <h2>The <span class="it">bio</span> line-up.</h2>
+      <p class="lead">A concept selection from our biodegradable range — filter by the industry you serve. Final specifications will be confirmed with client data.</p>
+    </div>
+    <div class="fbar rv" role="group" aria-label="Filter products by segment">
+      <button class="fbtn on" data-filter="all">All products</button>
+      <button class="fbtn" data-filter="food">Food</button>
+      <button class="fbtn" data-filter="pharma">Pharma</button>
+      <button class="fbtn" data-filter="chem">Chemical &amp; Agri</button>
+    </div>
+    <div class="grid g-3 rv-group">
+      <!-- Verde Bottle -->
+      <div class="card pcard tilt" data-cat="food">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Verde compostable bottle">
+          <rect x="49" y="14" width="32" height="16" rx="6" fill="#0B281A"/>
+          <rect x="56" y="28" width="18" height="14" rx="4" fill="#3F7E55"/>
+          <rect x="34" y="40" width="62" height="106" rx="22" fill="#A9D54B"/>
+          <rect x="38" y="72" width="54" height="40" rx="8" fill="#F6F1DE"/>
+          <path d="M53 104c0-8 5-13 14-13 0 8-5 13-14 13Z" fill="#3F7E55"/>
+          <rect x="42" y="48" width="8" height="88" rx="4" fill="rgba(255,255,255,.35)"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Verde Bottle</h3>
+          <p>Compostable bottle for dairy &amp; juices — crystal-clear, shelf-stable, PLA-based.</p>
+          <div class="spec-row"><span class="spec">250 ml / 500 ml / 1 L</span><span class="spec">PLA</span></div>
+          <div class="tags"><span class="tag">Food</span><span class="tag">Industrial compost</span></div>
+        </div>
+      </div>
+      <!-- Clamshell -->
+      <div class="card pcard tilt" data-cat="food">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable clamshell container">
+          <rect x="18" y="74" width="8" height="38" rx="4" fill="#0B281A"/>
+          <path d="M30 112 v-18 a35 26 0 0 1 70 0 v18 Z" fill="#E4EFB9"/>
+          <path d="M30 112 h70" stroke="#0B281A" stroke-width="3" stroke-linecap="round"/>
+          <path d="M30 116 h70 l-4 24 a8 8 0 0 1 -8 6 h-46 a8 8 0 0 1 -8 -6 Z" fill="#C3D992"/>
+          <path d="M50 30 v10M65 27 v10M80 30 v10" stroke="#8FB35F" stroke-width="3" stroke-linecap="round"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Fresh Clamshell</h3>
+          <p>Hinged takeaway container for fresh food — grease-resistant and vented.</p>
+          <div class="spec-row"><span class="spec">750 ml</span><span class="spec">PLA</span></div>
+          <div class="tags"><span class="tag">Food</span><span class="tag">Food service</span></div>
+        </div>
+      </div>
+      <!-- Tray -->
+      <div class="card pcard tilt" data-cat="food">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable three-compartment tray">
+          <ellipse cx="65" cy="132" rx="46" ry="8" fill="#10331F" opacity=".1"/>
+          <path d="M20 66 h90 l-6 56 a8 8 0 0 1 -8 7 H34 a8 8 0 0 1 -8 -7 Z" fill="#D9CFA8"/>
+          <rect x="22" y="58" width="86" height="12" rx="6" fill="#0B281A"/>
+          <path d="M52 70 v52M78 70 v52" stroke="#8C7B4E" stroke-width="3" stroke-linecap="round"/>
+          <path d="M32 88 q8 -8 16 0M58 92 q8 -8 16 0" stroke="#8C7B4E" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Harvest Tray</h3>
+          <p>Three-compartment tray for ready meals — hot-fill tolerant up to 90 °C.</p>
+          <div class="spec-row"><span class="spec">3-compartment</span><span class="spec">Bagasse–PLA</span></div>
+          <div class="tags"><span class="tag">Food</span><span class="tag">Hot-fill</span></div>
+        </div>
+      </div>
+      <!-- Keep Jar -->
+      <div class="card pcard tilt" data-cat="food pharma">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable storage jar">
+          <rect x="36" y="24" width="58" height="16" rx="7" fill="#0B281A"/>
+          <rect x="44" y="40" width="42" height="12" rx="4" fill="#3F7E55"/>
+          <rect x="34" y="50" width="62" height="96" rx="18" fill="#B9DBA1"/>
+          <rect x="42" y="80" width="46" height="42" rx="8" fill="rgba(16,51,33,.12)"/>
+          <path d="M56 116c0-9 6-14 15-14 0 9-6 14-15 14Z" fill="#2E6A45"/>
+          <rect x="42" y="60" width="10" height="76" rx="5" fill="rgba(255,255,255,.4)"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Keep Jar</h3>
+          <p>Storage jar for dry foods, supplements and powders — PHA-based, home-compostable.</p>
+          <div class="spec-row"><span class="spec">250–1000 ml</span><span class="spec">PHA</span></div>
+          <div class="tags"><span class="tag">Food</span><span class="tag">Pharma</span></div>
+        </div>
+      </div>
+      <!-- Dose Vial -->
+      <div class="card pcard tilt" data-cat="pharma">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable dose vial">
+          <rect x="44" y="34" width="42" height="14" rx="6" fill="#0B281A"/>
+          <rect x="50" y="46" width="30" height="76" rx="12" fill="#E4EFB9"/>
+          <rect x="50" y="84" width="30" height="38" rx="12" fill="#A9D54B" opacity=".65"/>
+          <rect x="46" y="34" width="50" height="6" rx="3" fill="#3F7E55"/>
+          <rect x="56" y="54" width="7" height="60" rx="3.5" fill="rgba(255,255,255,.5)"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Dose Vial</h3>
+          <p>Unit-dose vial for powders and liquids — precise, sterile-handled, compostable.</p>
+          <div class="spec-row"><span class="spec">30 ml</span><span class="spec">PLA–PBAT</span></div>
+          <div class="tags"><span class="tag">Pharma</span><span class="tag">Unit dose</span></div>
+        </div>
+      </div>
+      <!-- Care Bottle -->
+      <div class="card pcard tilt" data-cat="pharma">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable care bottle with pump">
+          <path d="M58 96 V40" stroke="#0B281A" stroke-width="7" stroke-linecap="round"/>
+          <path d="M58 44 h26" stroke="#0B281A" stroke-width="7" stroke-linecap="round"/>
+          <rect x="76" y="34" width="14" height="12" rx="4" fill="#0B281A"/>
+          <rect x="44" y="94" width="34" height="54" rx="12" fill="#B9DBA1"/>
+          <rect x="48" y="118" width="26" height="22" rx="6" fill="rgba(16,51,33,.14)"/>
+          <rect x="50" y="102" width="7" height="38" rx="3.5" fill="rgba(255,255,255,.4)"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Care Bottle</h3>
+          <p>Pump bottle for topical and personal-care formulations — PHA body, smooth stroke.</p>
+          <div class="spec-row"><span class="spec">150 ml</span><span class="spec">PHA</span></div>
+          <div class="tags"><span class="tag">Pharma</span><span class="tag">Pump format</span></div>
+        </div>
+      </div>
+      <!-- Agri Dose Pack -->
+      <div class="card pcard tilt" data-cat="chem">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable agricultural dose sachet">
+          <path d="M36 46 h58 l6 8 v60 a8 8 0 0 1 -8 8 H38 a8 8 0 0 1 -8 -8 v-60 Z" fill="#D9CFA8"/>
+          <rect x="30" y="38" width="70" height="10" rx="5" fill="#0B281A"/>
+          <path d="M42 70 h46M42 78 h46M42 86 h30" stroke="#8C7B4E" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="96" cy="42" r="3" fill="#FAF7EF" stroke="#0B281A" stroke-width="2"/>
+          <rect x="36" y="100" width="30" height="12" rx="6" fill="#A9D54B"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Agri Dose Pack</h3>
+          <p>Single-dose sachet for agricultural inputs — starch-blend film, water-compatible.</p>
+          <div class="spec-row"><span class="spec">100 ml</span><span class="spec">Starch blend</span></div>
+          <div class="tags"><span class="tag">Agri</span><span class="tag">Single dose</span></div>
+        </div>
+      </div>
+      <!-- Bloom Pot -->
+      <div class="card pcard tilt" data-cat="chem food">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable plantable grow pot with sprout">
+          <ellipse cx="65" cy="142" rx="40" ry="7" fill="#10331F" opacity=".12"/>
+          <path d="M38 74 h54 l-6 58 a6 6 0 0 1 -6 5 H50 a6 6 0 0 1 -6 -5 Z" fill="#C3D992"/>
+          <rect x="34" y="66" width="62" height="12" rx="6" fill="#0B281A"/>
+          <path d="M65 66 V40" stroke="#2E6A45" stroke-width="5" stroke-linecap="round"/>
+          <path d="M65 50 C48 46 40 32 42 20 c15 0 23 12 23 30Z" fill="#6CB87F"/>
+          <path d="M65 44 C82 40 90 26 88 14 c-15 0 -23 12 -23 30Z" fill="#A9D54B"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Bloom Pot</h3>
+          <p>Plantable nursery pot — grows with the seedling, then composts with the soil.</p>
+          <div class="spec-row"><span class="spec">500 ml–2 L</span><span class="spec">PLA</span></div>
+          <div class="tags"><span class="tag">Horticulture</span><span class="tag">Plantable</span></div>
+        </div>
+      </div>
+      <!-- Snack Cup -->
+      <div class="card pcard tilt" data-cat="food">
+        <div class="art"><svg viewBox="0 0 130 160" role="img" aria-label="Compostable snack cup with lid">
+          <ellipse cx="65" cy="146" rx="38" ry="7" fill="#10331F" opacity=".12"/>
+          <rect x="40" y="34" width="50" height="12" rx="6" fill="#0B281A"/>
+          <path d="M44 46 L86 46 L82 138 a6 6 0 0 1 -6 6 H54 a6 6 0 0 1 -6 -6 Z" fill="#B9DBA1"/>
+          <path d="M50 60 h30" stroke="rgba(16,51,33,.18)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M50 74 h30" stroke="rgba(16,51,33,.18)" stroke-width="4" stroke-linecap="round"/>
+          <rect x="50" y="94" width="30" height="26" rx="6" fill="rgba(16,51,33,.12)"/>
+          <path d="M59 118c0-6 4-10 10-10 0 6-4 10-10 10Z" fill="#2E6A45"/>
+          <rect x="48" y="56" width="8" height="80" rx="4" fill="rgba(255,255,255,.4)"/>
+        </svg></div>
+        <div class="bd">
+          <h3>Snack Cup</h3>
+          <p>Single-serve snack and dessert cup with a crisp-fitting lid — cold-chain friendly.</p>
+          <div class="spec-row"><span class="spec">150 / 250 ml</span><span class="spec">PHA</span></div>
+          <div class="tags"><span class="tag">Food</span><span class="tag">Single serve</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note rv" style="text-align:center">Product images are concept illustrations; specifications shown are illustrative pending client data.</p>
+  </div>
+</section>
+
+<!-- ================= SPEC TABLE ================= -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-head rv">
+      <span class="eyebrow">Flagship specifications</span>
+      <h2>Numbers that <span class="it">matter</span> to production lines.</h2>
+      <p class="lead">A quick comparison across three flagship biodegradable formats.</p>
+    </div>
+    <div class="table-wrap table-scroll rv">
+      <table class="spec">
+        <thead>
+          <tr><th>Product</th><th>Material</th><th>Capacity</th><th>Service temperature</th><th>End of life</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Verde Bottle</td><td>PLA</td><td>250 ml – 1 L</td><td>Up to 40 °C</td><td>Industrial composting</td></tr>
+          <tr><td>Harvest Tray</td><td>Bagasse–PLA composite</td><td>3-compartment</td><td>Up to 90 °C (hot-fill)</td><td>Industrial composting</td></tr>
+          <tr><td>Keep Jar</td><td>PHA</td><td>250 ml – 1 L</td><td>Up to 45 °C</td><td>Home &amp; industrial compost</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Illustrative values for concept presentation — to be validated per product line.</p>
+  </div>
+</section>
+
+<!-- ================= MATERIALS ================= -->
+<section class="sec sec-cream" id="materials">
+  <div class="container">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Material composition</span>
+      <h2>Four families of <span class="it">earth-friendly</span> materials.</h2>
+      <p class="lead">Each material is chosen per application — balancing performance on the shelf with responsibility after it.</p>
+    </div>
+    <div class="grid g-2 rv-group">
+      <div class="card rv">
+        <h3 style="display:flex;align-items:center;gap:.6em"><span class="icon-chip"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span> PLA — Polylactic acid</h3>
+        <p>Derived from fermented plant starch. Glass-clear, rigid and ideal for bottles and food service — industrially compostable.</p>
+        <div class="mat">
+          <div class="lbl"><span>Renewable content</span><em>~95%*</em></div>
+          <div class="bar"><i style="--w:.95"></i></div>
+        </div>
+      </div>
+      <div class="card rv">
+        <h3 style="display:flex;align-items:center;gap:.6em"><span class="icon-chip c-amber"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span> PBAT — Flexible workhorse</h3>
+        <p>A compostable co-polymer that adds flexibility and sealability to films and sachets — pairs beautifully with PLA.</p>
+        <div class="mat">
+          <div class="lbl"><span>Renewable content</span><em>~30%*</em></div>
+          <div class="bar"><i style="--w:.3"></i></div>
+        </div>
+      </div>
+      <div class="card rv">
+        <h3 style="display:flex;align-items:center;gap:.6em"><span class="icon-chip c-forest"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span> PHA — Microbial polymer</h3>
+        <p>Produced by micro-organisms from plant oils. Robust, water-resistant and compostable even in marine environments.</p>
+        <div class="mat">
+          <div class="lbl"><span>Renewable content</span><em>~100%*</em></div>
+          <div class="bar"><i style="--w:1"></i></div>
+        </div>
+      </div>
+      <div class="card rv">
+        <h3 style="display:flex;align-items:center;gap:.6em"><span class="icon-chip c-amber"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></span> Starch blends</h3>
+        <p>Cost-effective compostable blends for agricultural and horticultural applications — designed to disappear in soil.</p>
+        <div class="mat">
+          <div class="lbl"><span>Renewable content</span><em>~75%*</em></div>
+          <div class="bar"><i style="--w:.75"></i></div>
+        </div>
+      </div>
+    </div>
+    <p class="note" style="text-align:center">*Typical indicative values — actual composition per product to be confirmed.</p>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS STRIP ================= -->
+<section class="sec sec-dark">
+  <div class="glow lime" style="width:44vmin;height:44vmin;top:-12vmin;left:-8vmin"></div>
+  <div class="container">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Certification targets</span>
+      <h2>Compostability you can <span class="it">prove</span>.</h2>
+      <p class="lead">Every biodegradable product line is developed towards recognised compostability standards.</p>
+    </div>
+    <div class="chips rv" style="justify-content:center">
+      <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> EN 13432 — Industrial composting</span>
+      <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> OK compost (TÜV Austria)</span>
+      <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> OK compost HOME</span>
+      <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> BPI Certified — North America</span>
+      <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> ISO 14855 biodegradability</span>
+    </div>
+    <p class="note" style="text-align:center;color:rgba(230,237,222,.55)">Target standards per product line — final certification status to be confirmed with the client during development.</p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="sec">
+  <div class="container">
+    <div class="cta-band rv">
+      <h2>Put your product in a pack that <span class="it">disappears</span> — beautifully.</h2>
+      <p>Request the full biodegradable catalogue with specifications, MOQs and custom branding options for your segment.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="mailto:info@kanakapolypack.in">Request the catalogue <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn" style="border:1.5px solid rgba(247,244,234,.45);color:#F3F6E9" href="quality.html">See quality &amp; QA</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-about">
+        <a class="brand" href="index.html" aria-label="Kanaka Polypack — Home">
+          <svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true">
+            <defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E7449"/><stop offset="1" stop-color="#12351F"/></linearGradient></defs>
+            <rect width="44" height="44" rx="13" fill="url(#lgf)"/>
+            <path d="M13 32C13 20.5 21.5 12 34 12c0 12.5-8.5 21-21 21Z" fill="#C9E66B"/>
+            <path d="M13 32c6-9.5 12-15.5 20-19.5" stroke="#10331F" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span class="brand-t" style="color:#F3F6E9"><strong>Kanaka</strong> <em>Polypack</em><small style="color:rgba(201,230,107,.8)">PVT · LTD · INDIA</small></span>
+        </a>
+        <p>Manufacturer of high-quality HDPE &amp; PP packaging for the food, pharmaceutical and chemical industries — engineered for performance, inspired by nature.</p>
+        <div class="f-socials">
+          <a href="#" aria-label="LinkedIn" data-toast="LinkedIn profile coming soon"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></a>
+          <a href="mailto:info@kanakapolypack.in" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+          <a href="#" aria-label="Product catalogue" data-toast="Catalogue available on request"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rd.html">R&amp;D Hub</a></li>
+          <li><a href="circular.html">Circular Packaging</a></li>
+          <li><a href="biodegradable.html">Biodegradable</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="people.html">People &amp; Culture</a></li>
+          <li><a href="foundation.html">Foundation</a></li>
+          <li><a href="quality.html">Certifications &amp; QA</a></li>
+          <li><a href="mailto:info@kanakapolypack.in">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul class="f-contact" style="margin-top:0">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Kanaka Polypack Pvt Ltd<br>Industrial Estate, India</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@kanakapolypack.in">info@kanakapolypack.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span class="yr">2025</span> Kanaka Polypack Pvt Ltd — all rights reserved.</span>
+      <span>Concept website · content &amp; figures illustrative, pending client data.</span>
+    </div>
+  </div>
+</footer>
+<button class="btt" id="btt" aria-label="Back to top"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* footer year */
+  $$('.yr').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  /* nav: scrolled state, hide on scroll down, progress bar, back-to-top */
+  var nav = $('#nav'), prog = $('#progress'), btt = $('#btt');
+  var lastY = window.scrollY, ticking = false;
+  function onScroll() {
+    var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+    if (nav) {
+      nav.classList.toggle('scrolled', y > 26);
+      if (y > 420 && y > lastY + 6) nav.classList.add('nav-hide');
+      else if (y < lastY - 6 || y <= 420) nav.classList.remove('nav-hide');
+    }
+    if (prog) prog.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+    if (btt) btt.classList.toggle('show', y > 720);
+    lastY = y; ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  /* mobile drawer */
+  var burger = $('#burger'), drawer = $('#drawer');
+  function closeDrawer() {
+    if (!drawer) return;
+    drawer.classList.remove('open');
+    if (burger) { burger.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+    document.body.style.overflow = '';
+  }
+  if (burger && drawer) {
+    burger.addEventListener('click', function () {
+      var open = !drawer.classList.contains('open');
+      drawer.classList.toggle('open', open);
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    $$('a', drawer).forEach(function (a) { a.addEventListener('click', closeDrawer); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+  }
+
+  /* reveal on scroll (single + staggered groups) */
+  var rvs = $$('.rv');
+  if (reduced || !('IntersectionObserver' in window)) {
+    rvs.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+    rvs.forEach(function (el) { if (el.closest('.rv-group')) return; io.observe(el); });
+
+    var gio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var kids = $$('.rv', e.target);
+        kids.forEach(function (k, i) { k.style.setProperty('--d', (i * 0.09).toFixed(2) + 's'); k.classList.add('in'); });
+        gio.unobserve(e.target);
+      });
+    }, { threshold: 0.08 });
+    $$('.rv-group').forEach(function (g) { gio.observe(g); });
+  }
+
+  /* animated counters */
+  function fmt(v, dec) { return dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-IN'); }
+  function runCounter(el) {
+    var target = parseFloat(el.getAttribute('data-count')) || 0;
+    var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (reduced) { el.textContent = fmt(target, dec) + suffix; return; }
+    var dur = 1700, t0 = performance.now();
+    function frame(t) {
+      var p = Math.min((t - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 4);
+      el.textContent = fmt(target * e, dec) + suffix;
+      if (p < 1) window.requestAnimationFrame(frame);
+    }
+    window.requestAnimationFrame(frame);
+  }
+  var counters = $$('[data-count]');
+  if (reduced || !('IntersectionObserver' in window)) {
+    counters.forEach(function (c) {
+      c.textContent = fmt(parseFloat(c.getAttribute('data-count')) || 0, parseInt(c.getAttribute('data-dec') || '0', 10)) + (c.getAttribute('data-suffix') || '');
+    });
+  } else {
+    var cio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); } });
+    }, { threshold: 0.5 });
+    counters.forEach(function (c) { cio.observe(c); });
+  }
+
+  /* accordions */
+  $$('.acc-head').forEach(function (h) {
+    h.addEventListener('click', function () {
+      var item = h.closest('.acc');
+      if (!item) return;
+      var open = item.classList.toggle('open');
+      h.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* tabs */
+  $$('[data-tabs]').forEach(function (wrap) {
+    var scope = wrap.closest('[data-tabs-scope]') || wrap.parentElement;
+    var tabs = $$('[data-tab]', wrap);
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        tabs.forEach(function (x) { x.classList.toggle('on', x === t); });
+        $$('[data-pane]', scope).forEach(function (p) {
+          p.classList.toggle('on', p.getAttribute('data-pane') === t.getAttribute('data-tab'));
+        });
+      });
+    });
+  });
+
+  /* product filters */
+  var fbtns = $$('[data-filter]');
+  if (fbtns.length) {
+    var items = $$('[data-cat]');
+    fbtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        fbtns.forEach(function (x) { x.classList.toggle('on', x === b); });
+        var f = b.getAttribute('data-filter');
+        items.forEach(function (it) {
+          var show = f === 'all' || (it.getAttribute('data-cat') || '').split(' ').indexOf(f) > -1;
+          it.classList.toggle('hide', !show);
+          it.classList.remove('pop');
+          if (show) { void it.offsetWidth; it.classList.add('pop'); }
+        });
+      });
+    });
+  }
+
+  /* subtle 3D tilt on cards */
+  if (!reduced && window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
+    $$('.tilt').forEach(function (el) {
+      el.addEventListener('mousemove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = 'perspective(750px) rotateX(' + (-5 * y).toFixed(2) + 'deg) rotateY(' + (5 * x).toFixed(2) + 'deg) translateY(-5px)';
+      });
+      el.addEventListener('mouseleave', function () { el.style.transform = ''; });
+    });
+  }
+
+  /* toast */
+  var toastT;
+  function toast(msg) {
+    var t = $('#toast');
+    if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+    t.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span></span>';
+    t.querySelector('span').textContent = msg;
+    window.requestAnimationFrame(function () { t.classList.add('show'); });
+    clearTimeout(toastT);
+    toastT = window.setTimeout(function () { t.classList.remove('show'); }, 2800);
+  }
+  $$('[data-toast]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      toast(el.getAttribute('data-toast') || 'Noted — our team will follow up.');
+    });
+  });
+
+  /* back to top */
+  if (btt) btt.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  });
+})();
+
+</script>
+</body>
+</html>
